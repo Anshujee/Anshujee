@@ -6,7 +6,8 @@
   <p>Building secure, scalable and governed Azure environments through repeatable engineering practices.</p>
 
   <a href="https://www.linkedin.com/in/jee-anshu"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:jeeanshu24@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:jeeanshu24@gmail.com" title="jeeanshu24@gmail.com"><img src="https://img.shields.io/badge/Email-jeeanshu24%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:+917903494269" title="7903494269 / 7084508684"><img src="https://img.shields.io/badge/Contact-7903494269%20%2F%207084508684-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Contact" /></a>
   <a href="https://github.com/Anshujee"><img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
@@ -118,4 +119,4 @@ For VM lifecycle automation, my preferred design is to use explicit workload opt
 
 I welcome professional conversations around Azure Cloud Engineering, DevSecOps, platform engineering and infrastructure automation.
 
-**LinkedIn:** [Anshu Jee](https://www.linkedin.com/in/jee-anshu) · **Email:** [jeeanshu24@gmail.com](mailto:jeeanshu24@gmail.com) · **GitHub:** [Anshujee](https://github.com/Anshujee)
+**LinkedIn:** [Anshu Jee](https://www.linkedin.com/in/jee-anshu) · **Email:** [jeeanshu24@gmail.com](mailto:jeeanshu24@gmail.com) · **Contact:** [7903494269](tel:+917903494269) / [7084508684](tel:+917084508684) · **GitHub:** [Anshujee](https://github.com/Anshujee)
