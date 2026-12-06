@@ -13,7 +13,14 @@
 </a>
 <br/>
 <a href="https://github.com/Anshujee">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Multi-Region+Azure+Landing+Zones+(India+Primary+%7C+USA+DR);Hub-Spoke+Networking+%7C+Terraform+%26+Bicep+%7C+Azure+Automation+Runbooks;Azure+Policy+%7C+Microsoft+Defender+for+Cloud+%7C+FinOps+Cost+Management" alt="Architectural Focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Multi-Region+Azure+Landing+Zones+(India+Primary+%7C+USA+DR);Hub-Spoke+Networking+%7C+Terraform+%26+Bicep+%7C+Azure+Automation+Runbooks;AKS+%7C+Helm+%7C+Flux+GitOps+%7C+Prometheus+%26+Grafana+%7C+FinOps" alt="Architectural Focus" />
+</a>
+
+<br/><br/>
+
+<!-- Animated Tech Icon Strip -->
+<a href="https://github.com/Anshujee">
+  <img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,githubactions,powershell,python,grafana,prometheus&theme=dark" alt="Core Stack Icons" />
 </a>
 
 <br/><br/>
@@ -84,6 +91,16 @@
       <ul>
         <li>PowerShell & Python runbooks for VM Start/Stop scheduling, orphaned resource cleanup, and patch automation.</li>
         <li>Custom Azure Policy definitions for mandatory cost tagging.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>☸️ <a href="https://github.com/Anshujee/Project_Azure_3tire_web_appliction">Project_Azure_3tire_web_appliction</a></h3>
+      <p><b>End-to-End 3-Tier AKS DevOps & GitOps Platform</b></p>
+      <ul>
+        <li>3-tier application deployed on <b>Azure Kubernetes Service (AKS)</b> using <b>Terraform</b>, <b>Helm</b>, <b>Azure DevOps CI/CD</b>, and <b>Flux GitOps</b>.</li>
+        <li>Full observability stack with <b>Prometheus & Grafana</b>, containerization via <code>docker-compose.yml</code>, and Trivy security scanning.</li>
       </ul>
     </td>
   </tr>
